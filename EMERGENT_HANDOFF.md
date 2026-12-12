@@ -16,15 +16,19 @@ The site was built and hosted as a Claude artifact. It's now moving to Emergent,
 
 Plain static front end with no framework and no build step:
 
+All files sit at the top level of the repo (no folders):
+
 ```
 index.html        every page lives here as a <section class="page">, switched by the URL hash (#home, #about, #events, ...)
-css/style.css     all styles: design tokens, layout, dark mode, motion
-js/data.js        ALL site content and config: events, categories, FAQs, team, editions, gallery, registration settings
-js/app.js         public site logic: routing, events, schedule, registration form, gallery, dark mode, countdown
-js/admin.js       website content editor (used inside the organiser console)
-js/console.js     organiser console: dashboard, check-in, passes, payments, judging, rooms, tournament, roles, mail
-assets/           posters, gallery images, INBLOOM'26 brochure PDF
+style.css         all styles: design tokens, layout, dark mode, motion
+data.js           ALL site content and config: events, categories, FAQs, team, editions, gallery, registration settings
+app.js            public site logic: routing, events, schedule, registration form, gallery, dark mode, countdown
+admin.js          website content editor (used inside the organiser console)
+console.js        organiser console: dashboard, check-in, passes, payments, judging, rooms, tournament, roles, mail
+*.webp, *.jpg     posters and gallery images; INBLOOM26-Brochure.pdf is last year's brochure
 ```
+
+If you move things into folders later, update every path in index.html, data.js, app.js and style.css.
 
 Pages: Home, About, Events, Schedule, Register, Gallery, Team, Help, Organiser console (#admin).
 

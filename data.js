@@ -265,18 +265,18 @@ window.INBLOOM = {
     // For now: last year's posters and the INBLOOM'26 brochure's category covers.
     // Swap in real fest photos as they come in.
     photos: [
-      { src: "assets/inbloom26-poster.webp", caption: "INBLOOM'26 poster: Akaar, Shape Your Own Story" },
-      { src: "assets/inbloom25-poster.webp", caption: "INBLOOM'25 poster: Welcoming You From The Streets" },
-      { src: "assets/g26/dance.webp", caption: "INBLOOM'26 brochure: Dance" },
-      { src: "assets/g26/music.webp", caption: "INBLOOM'26 brochure: Music" },
-      { src: "assets/g26/media.webp", caption: "INBLOOM'26 brochure: Media" },
-      { src: "assets/g26/theatre.webp", caption: "INBLOOM'26 brochure: Theatre" },
-      { src: "assets/g26/literary.webp", caption: "INBLOOM'26 brochure: Literary" },
-      { src: "assets/g26/debate.webp", caption: "INBLOOM'26 brochure: Debate" },
-      { src: "assets/g26/art.webp", caption: "INBLOOM'26 brochure: Art & Creative" },
-      { src: "assets/g26/fashion.webp", caption: "INBLOOM'26 brochure: Fashion" },
-      { src: "assets/g26/prm.webp", caption: "INBLOOM'26 brochure: PR & Marketing" },
-      { src: "assets/g26/finance.webp", caption: "INBLOOM'26 brochure: Finance" }
+      { src: "inbloom26-poster.webp", caption: "INBLOOM'26 poster: Akaar, Shape Your Own Story" },
+      { src: "inbloom25-poster.webp", caption: "INBLOOM'25 poster: Welcoming You From The Streets" },
+      { src: "dance.webp", caption: "INBLOOM'26 brochure: Dance" },
+      { src: "music.webp", caption: "INBLOOM'26 brochure: Music" },
+      { src: "media.webp", caption: "INBLOOM'26 brochure: Media" },
+      { src: "theatre.webp", caption: "INBLOOM'26 brochure: Theatre" },
+      { src: "literary.webp", caption: "INBLOOM'26 brochure: Literary" },
+      { src: "debate.webp", caption: "INBLOOM'26 brochure: Debate" },
+      { src: "art.webp", caption: "INBLOOM'26 brochure: Art & Creative" },
+      { src: "fashion.webp", caption: "INBLOOM'26 brochure: Fashion" },
+      { src: "prm.webp", caption: "INBLOOM'26 brochure: PR & Marketing" },
+      { src: "finance.webp", caption: "INBLOOM'26 brochure: Finance" }
     ],
 
     highlights: [
@@ -301,10 +301,10 @@ window.INBLOOM = {
 
   editions: [
     { name: "INBLOOM'26", theme: "Akaar", tagline: "Shape your own story", dates: "20 & 21 Feb 2026",
-      where: "Auditorium, Central Block, 10 AM", photo: "assets/inbloom26-poster.webp",
+      where: "Auditorium, Central Block, 10 AM", photo: "inbloom26-poster.webp",
       note: "A circus big top under red stage lights, with a band playing in silhouette behind the name." },
     { name: "INBLOOM'25", theme: "Welcoming you from the streets", dates: "14 & 15 Feb 2025",
-      where: "Inauguration 14 Feb, 10 AM, Auditorium, Central Block", photo: "assets/inbloom25-poster.webp",
+      where: "Inauguration 14 Feb, 10 AM, Auditorium, Central Block", photo: "inbloom25-poster.webp",
       note: "Graffiti walls, spray cans and a dancer mid-air. The fest went full street art." }
   ],
 

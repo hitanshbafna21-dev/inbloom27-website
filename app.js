@@ -1,4 +1,4 @@
-/* INBLOOM'27 site behaviour. Content comes from js/data.js. */
+/* INBLOOM'27 site behaviour. Content comes from data.js. */
 {
 const D = window.INBLOOM, C = D.config;
 const $ = (s, r = document) => r.querySelector(s);
@@ -227,7 +227,7 @@ document.addEventListener("click", e => {
   $("#lbBody").innerHTML = `<img src="${esc(b.dataset.poster)}" alt="${esc(b.dataset.cap)} poster"><p>${esc(b.dataset.cap)}</p>`;
   $("#lightbox").showModal();
 });
-const nowCard = `<article class="ed now reveal"><a class="ed-pic now-pic" href="#events" aria-label="INBLOOM'27 events"><img src="assets/inbloom27-poster.webp" alt="" loading="lazy"><span class="now-shade" aria-hidden="true"></span><span class="ed-dot">Now showing</span><span class="now-foot"><span class="now-tag">Qala Se Kirdaar Tak</span><b class="ed-out">12-13 February</b></span></a><h3>2027 <a href="#events" aria-hidden="true" tabindex="-1">&#8599;</a></h3><p>12 &amp; 13 February &middot; Pune Lavasa Campus <em class="stc">Subject to change</em></p></article>`;
+const nowCard = `<article class="ed now reveal"><a class="ed-pic now-pic" href="#events" aria-label="INBLOOM'27 events"><img src="inbloom27-poster.webp" alt="" loading="lazy"><span class="now-shade" aria-hidden="true"></span><span class="ed-dot">Now showing</span><span class="now-foot"><span class="now-tag">Qala Se Kirdaar Tak</span><b class="ed-out">12-13 February</b></span></a><h3>2027 <a href="#events" aria-hidden="true" tabindex="-1">&#8599;</a></h3><p>12 &amp; 13 February &middot; Pune Lavasa Campus <em class="stc">Subject to change</em></p></article>`;
 function renderHome() {
   $("#factEvents").textContent = D.events.length;
   $("#homeCats").innerHTML = D.categories.map(c => {
@@ -574,7 +574,7 @@ $("#strip").addEventListener("click", e => {
   let body;
   if (it.src) body = `<img src="${esc(it.src)}" alt="${esc(it.caption)}">`;
   else if (gKey === "videos" && it.url) body = `<div class="lb-ph">${esc(it.caption)}<a class="btn gold" href="${esc(it.url)}" target="_blank" rel="noopener">Watch video</a></div>`;
-  else body = `<div class="lb-ph">${gKey === "videos" ? "Video coming soon" : "Photo coming soon"}<span style="font-size:16px">Add it in js/data.js</span></div>`;
+  else body = `<div class="lb-ph">${gKey === "videos" ? "Video coming soon" : "Photo coming soon"}<span style="font-size:16px">Add it in data.js</span></div>`;
   $("#lbBody").innerHTML = body + `<p>${esc(it.caption)}</p>`;
   $("#lightbox").showModal();
 });
@@ -620,7 +620,7 @@ $("#faqs").innerHTML = D.faqs.map(f => `<details><summary>${esc(f.q)}</summary><
 
 /* ---------- editable content (organiser admin) ----------
    Saved edits live in the site's shared database under site/<key>.
-   Visitors signed in to Claude get them live; everyone else sees js/data.js. */
+   Visitors signed in to Claude get them live; everyone else sees data.js. */
 const clone = v => JSON.parse(JSON.stringify(v));
 const contactOf = () => ({ email: C.email, instagram: C.instagram, instagramHandle: C.instagramHandle, phone: C.phone, feeNote: C.feeNote, paymentNote: C.paymentNote });
 const DEFAULTS = clone({ events: D.events, announcements: D.announcements, team: D.team, contact: contactOf() });
